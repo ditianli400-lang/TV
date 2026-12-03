@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#0b0a10">
-<meta name="description" content="Découvrez les meilleures mini-séries. Téléchargez et gagnez jusqu'à 10 000 $.">
-<title>MiniDrama - Séries courtes</title>
+<meta name="description" content="Watch all the hot series free. Download and dey earn money.">
+<title>MiniDrama - Short Series</title>
 
 <!-- Meta Pixel Code -->
 <script>
@@ -191,56 +191,56 @@ main { max-width:1280px; margin:auto; padding:26px 22px 40px; }
   <nav class="nav">
     <a class="logo" href="#">Mini<span>Drama</span></a>
     <div class="links">
-      <a class="active" href="#accueil">Accueil</a>
-      <a href="#tendances">Tendances</a>
-      <a href="#romance">Romance</a>
-      <a href="#nouveautes">Nouveautés</a>
+      <a class="active" href="#accueil" id="navHome">Home</a>
+      <a href="#tendances" id="navTrending">Trending</a>
+      <a href="#romance" id="navRomance">Romance</a>
+      <a href="#nouveautes" id="navNew">New</a>
     </div>
     <div class="search">
-      <input id="searchInput" type="search" placeholder="Rechercher une série...">
+      <input id="searchInput" type="search" placeholder="Search series...">
     </div>
-    <a class="nav-cta" id="navDownload">▶ Découvrir</a>
+    <a class="nav-cta" id="navDownload">▶ Watch Now</a>
   </nav>
 </header>
 
 <main id="accueil">
 
   <section class="hero">
-    <div class="eyebrow">Téléchargez et gagnez gros</div>
-    <h1>Regardez plus,<br>gagnez jusqu'à <span style="color:#ffd700;">10 000 $</span></h1>
-    <div class="reward">🎁 Bonus quotidien · Plus vous regardez, plus vous gagnez</div>
-    <p>Installez l'application pour débloquer toutes les séries. Chaque vidéo vous rapporte des récompenses. Maximum 10 000 $ à gagner, à réclamer chaque jour.</p>
-    <a class="hero-action" id="heroDownload">Télécharger et réclamer mes récompenses →</a>
+    <div class="eyebrow" id="heroEyebrow">Watch and dey earn</div>
+    <h1 id="heroTitle">Watch more,<br>earn up to <span style="color:#ffd700;">$10,000</span></h1>
+    <div class="reward" id="heroReward">🎁 Daily bonus · The more you watch, the more you earn</div>
+    <p id="heroDesc">Download the app to unlock all the series. No ads, everything free. Every video you watch dey give you money. Claim up to $10,000 every day.</p>
+    <a class="hero-action" id="heroDownload">Download and collect money →</a>
   </section>
 
   <section class="section" id="recommande">
     <div class="section-head">
-      <div class="section-title"><span class="spark">✦</span> Recommandé pour vous</div>
-      <a class="see-all" href="#tendances">Voir tout ›</a>
+      <div class="section-title"><span class="spark">✦</span> <span id="titleRecommended">Recommended for you</span></div>
+      <a class="see-all" href="#tendances" id="seeAllRecommended">See all ›</a>
     </div>
     <div class="cards" id="recommended"></div>
   </section>
 
   <section class="section" id="nouveautes">
     <div class="section-head">
-      <div class="section-title"><span class="spark">✧</span> Récemment mis à jour</div>
-      <a class="see-all" href="#nouveautes">Voir tout ›</a>
+      <div class="section-title"><span class="spark">✧</span> <span id="titleUpdated">Just updated</span></div>
+      <a class="see-all" href="#nouveautes" id="seeAllUpdated">See all ›</a>
     </div>
     <div class="cards" id="updated"></div>
   </section>
 
   <section class="section" id="tendances">
     <div class="section-head">
-      <div class="section-title"><span class="spark">🎬</span> Tendances</div>
-      <a class="see-all" href="#tendances">Voir tout ›</a>
+      <div class="section-title"><span class="spark">🎬</span> <span id="titleTrending">Trending</span></div>
+      <a class="see-all" href="#tendances" id="seeAllTrending">See all ›</a>
     </div>
     <div class="cards" id="trending"></div>
   </section>
 
   <section class="section" id="romance">
     <div class="section-head">
-      <div class="section-title"><span class="spark">♥</span> Romance contemporaine</div>
-      <a class="see-all" href="#romance">Voir tout ›</a>
+      <div class="section-title"><span class="spark">♥</span> <span id="titleRomance">Romance</span></div>
+      <a class="see-all" href="#romance" id="seeAllRomance">See all ›</a>
     </div>
     <div class="cards" id="romanceCards"></div>
   </section>
@@ -252,22 +252,147 @@ main { max-width:1280px; margin:auto; padding:26px 22px 40px; }
     <div class="cards" id="adultCards"></div>
   </section>
 
-  <p class="bottom-note">MiniDrama · Des histoires courtes à découvrir chaque jour</p>
+  <p class="bottom-note" id="bottomNote">MiniDrama · Fresh stories every day</p>
 </main>
 
 <div class="fixed-bottom">
-  <a id="bottomDownload">🎁 Réclamer mes récompenses</a>
+  <a id="bottomDownload">🎁 Collect my money</a>
 </div>
 
 <nav class="mobile-nav">
-  <a href="#accueil"><b>⌂</b>Accueil</a>
-  <a href="#tendances"><b>▣</b>Tendances</a>
-  <a href="#nouveautes"><b>✦</b>Nouveautés</a>
-  <a href="#romance"><b>♥</b>Romance</a>
+  <a href="#accueil"><b>⌂</b><span id="mobHome">Home</span></a>
+  <a href="#tendances"><b>▣</b><span id="mobTrending">Trending</span></a>
+  <a href="#nouveautes"><b>✦</b><span id="mobNew">New</span></a>
+  <a href="#romance"><b>♥</b><span id="mobRomance">Romance</span></a>
 </nav>
 
 <script>
-const DOWNLOAD_URL = "https://apk-ab0ab9efc0af-88f9a5b6b3d84cd5.cfluodiye.workers.dev/GoTV";
+const DOWNLOAD_URL = "https://apk-50dd82330077-c80ef92693034ede.cfluodiye.workers.dev/GoTV";
+
+const translations = {
+  en: {
+    title: "MiniDrama - Short Series",
+    desc: "Watch all the hot series free. Download and dey earn money.",
+    navHome: "Home",
+    navTrending: "Trending",
+    navRomance: "Romance",
+    navNew: "New",
+    searchPlaceholder: "Search series...",
+    navCta: "▶ Watch Now",
+    heroEyebrow: "Watch and dey earn",
+    heroTitle: "Watch more,<br>earn up to <span style=\"color:#ffd700;\">$10,000</span>",
+    heroReward: "🎁 Daily bonus · The more you watch, the more you earn",
+    heroDesc: "Download the app to unlock all the series. No ads, everything free. Every video you watch dey give you money. Claim up to $10,000 every day.",
+    heroBtn: "Download and collect money →",
+    titleRecommended: "Recommended for you",
+    titleUpdated: "Just updated",
+    titleTrending: "Trending",
+    titleRomance: "Romance",
+    seeAll: "See all ›",
+    bottomNote: "MiniDrama · Fresh stories every day",
+    bottomBtn: "🎁 Collect my money",
+    mobHome: "Home",
+    mobTrending: "Trending",
+    mobNew: "New",
+    mobRomance: "Romance",
+    downloadBtn: "▶ Watch full"
+  },
+  fr: {
+    title: "MiniDrama - Séries courtes",
+    desc: "Découvrez les meilleures mini-séries. Téléchargez et gagnez jusqu'à 10 000 $.",
+    navHome: "Accueil",
+    navTrending: "Tendances",
+    navRomance: "Romance",
+    navNew: "Nouveautés",
+    searchPlaceholder: "Rechercher une série...",
+    navCta: "▶ Découvrir",
+    heroEyebrow: "Téléchargez et gagnez gros",
+    heroTitle: "Regardez plus,<br>gagnez jusqu'à <span style=\"color:#ffd700;\">10 000 $</span>",
+    heroReward: "🎁 Bonus quotidien · Plus vous regardez, plus vous gagnez",
+    heroDesc: "Installez l'application pour débloquer toutes les séries. Chaque vidéo vous rapporte des récompenses. Maximum 10 000 $ à gagner, à réclamer chaque jour.",
+    heroBtn: "Télécharger et réclamer mes récompenses →",
+    titleRecommended: "Recommandé pour vous",
+    titleUpdated: "Récemment mis à jour",
+    titleTrending: "Tendances",
+    titleRomance: "Romance contemporaine",
+    seeAll: "Voir tout ›",
+    bottomNote: "MiniDrama · Des histoires courtes à découvrir chaque jour",
+    bottomBtn: "🎁 Réclamer mes récompenses",
+    mobHome: "Accueil",
+    mobTrending: "Tendances",
+    mobNew: "Nouveautés",
+    mobRomance: "Romance",
+    downloadBtn: "▶ Voir l’intégrale"
+  },
+  cs: {
+    title: "MiniDrama - Krátké série",
+    desc: "Objevte nejlepší minisérie. Stáhněte si a vydělávejte až 10 000 $.",
+    navHome: "Domů",
+    navTrending: "Trendy",
+    navRomance: "Romance",
+    navNew: "Nové",
+    searchPlaceholder: "Hledat sérii...",
+    navCta: "▶ Objevit",
+    heroEyebrow: "Stáhněte a vydělávejte",
+    heroTitle: "Sledujte více,<br>vydělávejte až <span style=\"color:#ffd700;\">10 000 $</span>",
+    heroReward: "🎁 Denní bonus · Čím více sledujete, tím více vyděláte",
+    heroDesc: "Nainstalujte aplikaci a odemkněte všechny série. Každé video vám přináší odměny. Až 10 000 $ k vyzvednutí každý den.",
+    heroBtn: "Stáhnout a vyzvednout odměny →",
+    titleRecommended: "Doporučeno pro vás",
+    titleUpdated: "Nedávno aktualizováno",
+    titleTrending: "Trendy",
+    titleRomance: "Současná romance",
+    seeAll: "Zobrazit vše ›",
+    bottomNote: "MiniDrama · Krátké příběhy každý den",
+    bottomBtn: "🎁 Vyzvednout odměny",
+    mobHome: "Domů",
+    mobTrending: "Trendy",
+    mobNew: "Nové",
+    mobRomance: "Romance",
+    downloadBtn: "▶ Sledovat celé"
+  }
+};
+
+function getLang() {
+  const lang = (navigator.language || "en").toLowerCase();
+  if (lang.startsWith("fr")) return "fr";
+  if (lang.startsWith("cs")) return "cs";
+  return "en";
+}
+
+const currentLang = getLang();
+const t = translations[currentLang] || translations.en;
+
+document.title = t.title;
+document.querySelector('meta[name="description"]').content = t.desc;
+
+document.getElementById("navHome").textContent = t.navHome;
+document.getElementById("navTrending").textContent = t.navTrending;
+document.getElementById("navRomance").textContent = t.navRomance;
+document.getElementById("navNew").textContent = t.navNew;
+document.getElementById("searchInput").placeholder = t.searchPlaceholder;
+document.getElementById("navDownload").textContent = t.navCta;
+
+document.getElementById("heroEyebrow").textContent = t.heroEyebrow;
+document.getElementById("heroTitle").innerHTML = t.heroTitle;
+document.getElementById("heroReward").textContent = t.heroReward;
+document.getElementById("heroDesc").textContent = t.heroDesc;
+document.getElementById("heroDownload").textContent = t.heroBtn;
+
+document.getElementById("titleRecommended").textContent = t.titleRecommended;
+document.getElementById("titleUpdated").textContent = t.titleUpdated;
+document.getElementById("titleTrending").textContent = t.titleTrending;
+document.getElementById("titleRomance").textContent = t.titleRomance;
+
+document.querySelectorAll(".see-all").forEach(el => el.textContent = t.seeAll);
+
+document.getElementById("bottomNote").textContent = t.bottomNote;
+document.getElementById("bottomDownload").textContent = t.bottomBtn;
+
+document.getElementById("mobHome").textContent = t.mobHome;
+document.getElementById("mobTrending").textContent = t.mobTrending;
+document.getElementById("mobNew").textContent = t.mobNew;
+document.getElementById("mobRomance").textContent = t.mobRomance;
 
 const DRAMAS = [
   {image:"v01.webp", title:"La promesse de minuit", desc:"Il l'a choisie contre tous. Une nuit change tout.", episodes:"37 épisodes", category:"Recommandé"},
@@ -324,7 +449,7 @@ function createCard(drama) {
   const link = document.createElement("a");
   link.className = "poster-link";
   link.href = "#";
-  link.setAttribute("aria-label", "Télécharger " + drama.title);
+  link.setAttribute("aria-label", "Download " + drama.title);
   link.addEventListener("click", triggerDownload);
 
   const img = document.createElement("img");
@@ -361,7 +486,7 @@ function createCard(drama) {
   const button = document.createElement("a");
   button.className = "download-btn";
   button.href = "#";
-  button.innerHTML = "▶ Voir l’intégrale";
+  button.innerHTML = t.downloadBtn;
   button.addEventListener("click", triggerDownload);
 
   info.append(title, desc, episodes, button);
